@@ -1,0 +1,7 @@
+2 test cases
+
+git init
+git remote add origin https://github.com/sanjaykarthik2001-lgtm/practice-git-june-2026.git
+git status
+git add . --> All files
+git add .fileOne.txt 

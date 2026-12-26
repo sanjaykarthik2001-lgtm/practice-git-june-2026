@@ -19,3 +19,5 @@ git log
 git log --oneline
 git branch
 git pull
+git checkout master --> It will move to madter branch
+git checkout -b testTwo --> It will create a new and branch and it will move

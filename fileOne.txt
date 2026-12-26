@@ -14,3 +14,8 @@ git config --list
 git config user.name
 git config user.email
 git clone https://github.com
+
+git log
+git log --oneline
+git branch
+git pull

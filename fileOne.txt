@@ -1,7 +1,16 @@
 2 test cases
 
+5 testcases
+
+
 git init
 git remote add origin https://github.com/sanjaykarthik2001-lgtm/practice-git-june-2026.git
 git status
 git add . --> All files
 git add .fileOne.txt 
+git commit -m "first commit"
+git push -u origin master 
+git config --list
+git config user.name
+git config user.email
+git clone https://github.com
